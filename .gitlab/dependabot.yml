@@ -1,0 +1,5 @@
+$schema: https://dependabot-gitlab.gitlab.io/dependabot/dependabot-gitlab-schema.json
+version: 2
+updates:
+  - package-ecosystem: cargo
+    direcotry: "/"
